@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPUB &amp; Müzik — Gizlilik Politikası / Privacy Policy</title>
+<style>
+  body { margin: 0; padding: 0 16px 64px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.6; color: #1a1a1a; background: #fdfdfd; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.7em; margin-top: 1.4em; }
+  h2 { font-size: 1.25em; margin-top: 1.6em; border-bottom: 1px solid #e0e0e0; padding-bottom: 4px; }
+  h3 { font-size: 1.05em; margin-top: 1.3em; }
+  a { color: #0b57d0; }
+  code { background: #f0f0f0; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  .meta { color: #555; font-size: 0.95em; }
+  .lang-nav { margin-top: 20px; font-size: 0.95em; }
+  .divider { margin: 56px 0 8px; border: 0; border-top: 2px solid #ccc; }
+  ul { padding-left: 22px; }
+  .placeholder { background: #fff3cd; border: 1px dashed #b8860b; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #e4e4e4; }
+    h2 { border-color: #333; }
+    a { color: #8ab4f8; }
+    code { background: #2a2a2a; }
+    .meta { color: #aaa; }
+    .placeholder { background: #3a3010; border-color: #d0a020; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<nav class="lang-nav">
+  <a href="#gizlilik-politikasi">Türkçe</a> · <a href="#privacy-policy">English</a>
+</nav>
+
+<!-- ===================== TÜRKÇE ===================== -->
+
+<h1 id="gizlilik-politikasi">Gizlilik Politikası — EPUB &amp; Müzik</h1>
+<p class="meta">Uygulama: <strong>EPUB &amp; Müzik</strong> (<code>com.kitapokumauygulamasi.app</code>)<br>
+Yürürlük tarihi: <strong>11 Temmuz 2026</strong><br>
+Geliştirici iletişim: <a href="mailto:ozyurekb19@gmail.com">ozyurekb19@gmail.com</a></p>
+
+<p><strong>Kısa özet:</strong> EPUB &amp; Müzik'in çekirdek okuma deneyimi ücretsizdir; reklam içermez, analitik/izleme SDK'sı içermez ve kendine ait kullanıcı hesabı oluşturmaz. Bazı ek özellikler (bkz. bölüm 1.5) isteğe bağlı aylık abonelikle açılır; abonelik ödemesi tamamen Google Play üzerinden yapılır, uygulama kart/banka bilgisi görmez veya saklamaz. Geliştiriciye ait hiçbir sunucu yoktur: uygulama sizin hakkınızdaki hiçbir veriyi satmaz veya reklamcılarla paylaşmaz. Aşağıda, uygulamanın yaptığı <em>tüm</em> ağ bağlantıları eksiksiz olarak açıklanmıştır.</p>
+
+<h2>1. İşlenen veriler ve nereye gittikleri</h2>
+
+<h3>1.1 Spotify bağlantısı (isteğe bağlı)</h3>
+<ul>
+  <li>Spotify'a bağlanmayı siz seçerseniz giriş, Spotify'ın kendi sayfasında <strong>Authorization Code + PKCE</strong> akışıyla yapılır. Spotify şifreniz uygulamaya asla girmez ve uygulama tarafından görülmez.</li>
+  <li>Erişim ve yenileme jetonları (token) <strong>yalnızca cihazınızda</strong>, Android'in güvenli depolama alanında (expo-secure-store / Android Keystore) şifreli olarak saklanır. Jetonlar geliştiriciye veya üçüncü taraflara gönderilmez; yalnızca <code>accounts.spotify.com</code> ve <code>api.spotify.com</code> adreslerine, sizin istediğiniz işlemler (çalma listelerinizi görme, müziği başlatma/duraklatma, ses düzeyi) için iletilir.</li>
+  <li>Spotify'dan alınan bilgiler (profil adı, hesap türü, çalma listeleri, çalma durumu) yalnızca ekranda göstermek için bellekte tutulur; kalıcı olarak kaydedilmez. Çalma listesi kapak görselleri Spotify sunucularından (<code>open.spotify.com</code> ve Spotify görsel sunucuları) yüklenir.</li>
+  <li>Uygulama içindeki <strong>"Bağlantıyı kes"</strong> düğmesi jetonları cihazdan anında ve kalıcı olarak siler.</li>
+  <li>Spotify hesabınızda tutulan veriler Spotify'ın kendi politikasına tabidir: <a href="https://www.spotify.com/legal/privacy-policy/">Spotify Gizlilik Politikası</a>.</li>
+</ul>
+
+<h3>1.2 Kitap türü tespiti (Open Library)</h3>
+<ul>
+  <li>Bir EPUB içe aktardığınızda uygulama, okuma müziği önerebilmek için kitabın türünü tahmin etmeye çalışır. EPUB dosyasının kendi tür etiketleri yetersizse, <strong>kitabın yazar adı</strong> (yalnızca bu metin; sizinle ilgili hiçbir bilgi değil) <code>openlibrary.org</code> adresine bir arama sorgusu olarak gönderilir.</li>
+  <li>Yanıt yalnızca tür önerisi üretmek için anlık olarak kullanılır; sorgu veya yanıt saklanmaz. İnternet yoksa tespit tamamen cihaz içinde, çevrimdışı anahtar kelime eşleştirmesiyle yapılır.</li>
+</ul>
+
+<h3>1.3 İnternet radyosu</h3>
+<ul>
+  <li>Uygulamada hazır listelenen radyo istasyonları SomaFM (<code>somafm.com</code>) ve SRG SSR Radio Swiss (<code>stream.srg-ssr.ch</code>) yayın sunucularından çalınır. Bir yayını <strong>siz başlattığınızda</strong>, her internet bağlantısında olduğu gibi cihazınızın IP adresi ilgili yayın sunucusuna iletilir. Bu sunucular geliştiriciyle hiçbir veri paylaşmaz.</li>
+  <li>Kendi eklediğiniz özel istasyon URL'leri de aynı şekilde doğrudan o sunucuya bağlanır; yazdığınız URL yalnızca cihazınızda saklanır.</li>
+</ul>
+
+<h3>1.4 Cihazınızda kalan veriler</h3>
+<ul>
+  <li>İçe aktardığınız EPUB kitapları ve ses dosyaları uygulamanın özel klasörüne kopyalanır ve <strong>cihazınızdan asla çıkmaz</strong>.</li>
+  <li>Okuma konumları, vurgular, notlar, tür seçimleri ve uygulama ayarları yalnızca cihazdaki yerel depolamada (AsyncStorage) tutulur; hiçbir yere gönderilmez, yedeklenmez, eşitlenmez.</li>
+</ul>
+
+<h3>1.5 Abonelik (RevenueCat)</h3>
+<ul>
+  <li>Bazı özellikler (Kişisel Tempo, Kitap Atmosferi, Sahne Sezgisi, Ambiyans Mikseri, Medya Kumandası) isteğe bağlı aylık abonelikle açılır. Ödeme <strong>tamamen Google Play üzerinden</strong> yapılır; uygulama veya geliştirici kart/banka bilgilerinizi hiçbir zaman görmez, işlemez veya saklamaz.</li>
+  <li>Abonelik durumunu doğrulamak için RevenueCat (<code>revenuecat.com</code>) hizmeti kullanılır. RevenueCat; cihaza özgü anonim bir kullanıcı kimliği, satın alma geçmişi ve cihaz tanımlayıcıları toplar — bunlar yalnızca aboneliğinizin geçerli olup olmadığını doğrulamak için kullanılır, reklam veya profil oluşturma amacıyla kullanılmaz. Ayrıntılar: <a href="https://www.revenuecat.com/privacy/">RevenueCat Gizlilik Politikası</a>.</li>
+  <li>Aboneliği, uygulama içindeki "Aboneliği Yönet" bağlantısından açılan Google Play'in kendi abonelik yönetim ekranından istediğiniz zaman iptal edebilirsiniz.</li>
+</ul>
+
+<p>Yukarıdakiler uygulamanın yaptığı ağ bağlantılarının tamamıdır. Başka hiçbir sunucuya bağlanılmaz.</p>
+
+<h2>2. Satılmayan ve paylaşılmayan veriler</h2>
+<p>Uygulama hiçbir veriyi satmaz, kiralamaz, reklamcılarla veya veri simsarlarıyla paylaşmaz. Reklam SDK'sı, analitik SDK'sı, çökme raporlama servisi veya izleme teknolojisi <strong>yoktur</strong>. Geliştiricinin sizin verinize erişebileceği bir sunucu da yoktur.</p>
+
+<h2>3. Veri silme</h2>
+<ul>
+  <li><strong>Uygulamayı kaldırmak her şeyi siler:</strong> kitaplar, ses dosyaları, okuma verileri, ayarlar ve Spotify jetonları dahil, uygulamanın cihazda tuttuğu tüm veriler uygulamayla birlikte silinir.</li>
+  <li><strong>Spotify:</strong> Uygulama içindeki "Bağlantıyı kes" düğmesi jetonları anında siler. Spotify hesabınızın kendisi ve orada tutulan veriler Spotify'a aittir; bunları <a href="https://www.spotify.com/account/apps/">Spotify hesap ayarlarınızdan</a> (uygulamanın erişimini kaldırarak) ve <a href="https://www.spotify.com/legal/privacy-policy/">Spotify Gizlilik Politikası</a> kapsamındaki haklarınızla yönetirsiniz.</li>
+</ul>
+
+<h2>4. Çocuklar</h2>
+<p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek 13 yaş altından veri işlemez (uygulama zaten hiç kimseden veri toplamaz).</p>
+
+<h2>5. Değişiklikler</h2>
+<p>Bu politika değişirse güncel sürüm bu sayfada, yeni yürürlük tarihiyle yayımlanır.</p>
+
+<h2>6. İletişim</h2>
+<p>Sorularınız için: <a href="mailto:ozyurekb19@gmail.com">ozyurekb19@gmail.com</a></p>
+
+<h2 id="kullanim-kosullari">Kullanım Koşulları</h2>
+<ul>
+  <li>EPUB &amp; Müzik <strong>hiçbir kitap veya müzik içeriği sağlamaz, barındırmaz veya dağıtmaz</strong>. Uygulama; sizin cihazınıza kendinizin eklediği EPUB ve ses dosyalarını açan, üçüncü taraf yayın akışlarını çalan bir okuyucu/oynatıcıdır.</li>
+  <li>İçe aktardığınız her içeriğin (EPUB dosyaları, ses dosyaları, eklediğiniz yayın URL'leri) yasalara uygun biçimde edinilmiş olmasından ve kullanım haklarından <strong>yalnızca siz sorumlusunuz</strong>.</li>
+  <li>Hazır listelenen radyo yayınları (SomaFM, Radio Swiss) ve Spotify, kendi kullanım koşullarına sahip üçüncü taraf hizmetlerdir; kullanılabilirlikleri geliştirici tarafından garanti edilmez.</li>
+  <li>Uygulama "olduğu gibi" sunulur; ücretsizdir ve ticari garanti verilmez.</li>
+</ul>
+
+<hr class="divider">
+
+<!-- ===================== ENGLISH ===================== -->
+
+<h1 id="privacy-policy">Privacy Policy — EPUB &amp; Müzik</h1>
+<p class="meta">App: <strong>EPUB &amp; Müzik</strong> (<code>com.kitapokumauygulamasi.app</code>)<br>
+Effective date: <strong>July 11, 2026</strong><br>
+Developer contact: <a href="mailto:ozyurekb19@gmail.com">ozyurekb19@gmail.com</a></p>
+
+<p><strong>Summary:</strong> EPUB &amp; Müzik's core reading experience is free; it contains no ads and no analytics or tracking SDKs, and creates no user accounts of its own. Some additional features (see section 1.5) unlock with an optional monthly subscription billed entirely through Google Play; the app never sees or stores your card or bank details. There is no developer server: the app does not sell your data or share it with advertisers. Every network connection the app makes is fully described below.</p>
+
+<h2>1. What is processed and where it goes</h2>
+
+<h3>1.1 Spotify connection (optional)</h3>
+<ul>
+  <li>If you choose to connect Spotify, sign-in happens on Spotify's own page using the <strong>Authorization Code + PKCE</strong> flow. Your Spotify password never enters and is never visible to the app.</li>
+  <li>Access and refresh tokens are stored <strong>on your device only</strong>, encrypted in Android's secure storage (expo-secure-store / Android Keystore). Tokens are never sent to the developer or any third party; they are transmitted only to <code>accounts.spotify.com</code> and <code>api.spotify.com</code> to carry out the actions you request (viewing your playlists, play/pause, volume).</li>
+  <li>Information received from Spotify (profile name, account type, playlists, playback state) is held in memory only for display and is not persisted. Playlist cover images are loaded from Spotify's servers (<code>open.spotify.com</code> and Spotify's image CDN).</li>
+  <li>The in-app <strong>"Disconnect"</strong> button immediately and permanently deletes the tokens from the device.</li>
+  <li>Data held in your Spotify account is governed by Spotify's own policy: <a href="https://www.spotify.com/legal/privacy-policy/">Spotify Privacy Policy</a>.</li>
+</ul>
+
+<h3>1.2 Book genre detection (Open Library)</h3>
+<ul>
+  <li>When you import an EPUB, the app tries to guess the book's genre to suggest reading music. If the EPUB's own subject tags are insufficient, the <strong>book's author name</strong> (that text only — nothing about you) is sent as a search query to <code>openlibrary.org</code>.</li>
+  <li>The response is used momentarily to produce a genre suggestion; neither query nor response is stored. Offline, detection falls back to fully on-device keyword matching.</li>
+</ul>
+
+<h3>1.3 Internet radio</h3>
+<ul>
+  <li>The built-in radio stations stream from SomaFM (<code>somafm.com</code>) and SRG SSR Radio Swiss (<code>stream.srg-ssr.ch</code>) servers. When <strong>you</strong> start a stream, your device's IP address is transmitted to that streaming server, as with any internet connection. These servers share nothing with the developer.</li>
+  <li>Custom station URLs you add connect directly to that server in the same way; the URL you type is stored on your device only.</li>
+</ul>
+
+<h3>1.4 Data that stays on your device</h3>
+<ul>
+  <li>EPUB books and audio files you import are copied into the app's private folder and <strong>never leave your device</strong>.</li>
+  <li>Reading positions, highlights, notes, genre choices, and app settings live only in local on-device storage (AsyncStorage); they are never uploaded, backed up, or synced anywhere.</li>
+</ul>
+
+<h3>1.5 Subscription (RevenueCat)</h3>
+<ul>
+  <li>Some features (Kişisel Tempo, Kitap Atmosferi, Sahne Sezgisi, the ambient mixer, the media remote) unlock with an optional monthly subscription. Payment is handled <strong>entirely by Google Play</strong>; the app and developer never see, process, or store your card or bank details.</li>
+  <li>Subscription status is verified using the RevenueCat (<code>revenuecat.com</code>) service. RevenueCat collects a device-scoped anonymous user ID, purchase history, and device identifiers — used solely to verify whether your subscription is active, not for advertising or profiling. Details: <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</li>
+  <li>You can cancel anytime via the "Manage Subscription" link in the app, which opens Google Play's own subscription management screen.</li>
+</ul>
+
+<p>The above is the complete list of network connections the app makes. No other server is contacted.</p>
+
+<h2>2. No selling, no sharing</h2>
+<p>The app does not sell, rent, or share any data with advertisers or data brokers. There are <strong>no</strong> ad SDKs, analytics SDKs, crash-reporting services, or tracking technologies. There is also no developer server that could access your data.</p>
+
+<h2>3. Data deletion</h2>
+<ul>
+  <li><strong>Uninstalling removes everything:</strong> books, audio files, reading data, settings, and Spotify tokens — all data the app keeps on the device is deleted with the app.</li>
+  <li><strong>Spotify:</strong> the in-app "Disconnect" button deletes the tokens instantly. Your Spotify account itself and the data held there belong to Spotify; manage them via <a href="https://www.spotify.com/account/apps/">your Spotify account settings</a> (revoking the app's access) and your rights under the <a href="https://www.spotify.com/legal/privacy-policy/">Spotify Privacy Policy</a>.</li>
+</ul>
+
+<h2>4. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly process data from anyone under 13 (the app collects no data from anyone).</p>
+
+<h2>5. Changes</h2>
+<p>If this policy changes, the current version will be published on this page with a new effective date.</p>
+
+<h2>6. Contact</h2>
+<p>Questions: <a href="mailto:ozyurekb19@gmail.com">ozyurekb19@gmail.com</a></p>
+
+<h2 id="terms">Terms of Use</h2>
+<ul>
+  <li>EPUB &amp; Müzik <strong>supplies, hosts, and distributes no book or music content</strong>. It is a reader/player for EPUB and audio files you add to your own device yourself, and for third-party radio streams.</li>
+  <li>You are <strong>solely responsible</strong> for the legality of, and your rights to use, all content you import (EPUB files, audio files, stream URLs you add).</li>
+  <li>The listed radio streams (SomaFM, Radio Swiss) and Spotify are third-party services with their own terms; their availability is not guaranteed by the developer.</li>
+  <li>The app is provided "as is", free of charge, without commercial warranty.</li>
+</ul>
+
+</main>
+</body>
+</html>
